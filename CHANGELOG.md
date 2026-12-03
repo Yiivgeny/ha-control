@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.4
+
+- Verified native LLM API registration, all five tool schemas, tool responses and administrator checks on Core 2026.12.0. Release CI now runs against this Core image.
+
 ## 0.2.3
 
 - Adapted the native LLM API to Home Assistant Core 2026.11.3: `probatio` tool schemas, explicit tool ownership, administrator-only API metadata and `ToolResult` responses.
